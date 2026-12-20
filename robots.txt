@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://masterkeydigital.github.io/masterkey-tools/sitemap.xml
+Sitemap: https://masterkeydigital.github.io/k-aeo-data/sitemap.xml

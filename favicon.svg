@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MasterKey Digital">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4a5d49"/>
+      <stop offset="1" stop-color="#273327"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#g)"/>
+  <circle cx="32" cy="20" r="8.5" fill="#f5f1e6"/>
+  <path d="M24 30h16l3.6 22H20.4z" fill="#f5f1e6"/>
+  <circle cx="32" cy="20" r="3.2" fill="#4a5d49"/>
+</svg>
