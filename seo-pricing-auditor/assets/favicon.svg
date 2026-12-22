@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MasterKey Digital — SEO &amp; Pricing Page Audit API">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16264a"/>
+      <stop offset="1" stop-color="#0a1326"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#g)" stroke="#2c4475"/>
+  <g fill="none" stroke="#f6b73c" stroke-width="2.4" stroke-linecap="round">
+    <rect x="17" y="14" width="30" height="22" rx="3"/>
+    <path d="M17 21h30M17 28h30M27 14v22M37 14v22"/>
+  </g>
+  <path d="M31 36v13l4.5 4v-8h4v-4h-4v-5z" fill="#f6b73c"/>
+</svg>
