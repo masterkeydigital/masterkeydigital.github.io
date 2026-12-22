@@ -80,6 +80,7 @@ code,pre{font-family:"JetBrains Mono","SFMono-Regular",Consolas,"Liberation Mono
 .nav{display:flex;align-items:center;gap:22px;font-size:14.5px}
 .nav a{text-decoration:none;color:var(--muted);transition:color .15s}
 .nav a:hover,.nav a:focus-visible{color:var(--ink)}
+.nav a.btn-primary,.nav a.btn-primary:hover,.nav a.btn-primary:focus-visible{color:#1b1300}
 .nav .btn{padding:9px 16px;font-size:14px}
 @media (max-width:900px){.nav a:not(.btn){display:none}}
 @media (max-width:430px){.brand span.brand-text{font-size:15px}.brand small{display:none}}
@@ -148,6 +149,7 @@ section.alt{background:linear-gradient(180deg,var(--bg),var(--bg-2) 40%,var(--bg
 .card li{position:relative;padding-left:22px;font-size:14px;color:#cfdaf0;line-height:1.45}
 .card li::before{content:"✓";position:absolute;left:0;top:0;color:var(--gold);font-weight:700;font-size:13px}
 .card .ico{width:38px;height:38px;border-radius:11px;background:var(--gold-soft);border:1px solid rgba(246,183,60,.28);display:grid;place-items:center;margin-bottom:12px;font-size:18px}
+.card .ico svg{width:20px;height:20px;display:block}
 .card-grid.c2{grid-template-columns:repeat(2,1fr)}
 @media (max-width:900px){.card-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:620px){.card-grid,.card-grid.c2{grid-template-columns:1fr}}
@@ -162,8 +164,8 @@ section.alt{background:linear-gradient(180deg,var(--bg),var(--bg-2) 40%,var(--bg
 .before .tag{background:rgba(255,128,128,.14);color:var(--red);border:1px solid rgba(255,128,128,.3)}
 .after .tag{background:var(--green-soft);color:var(--green);border:1px solid rgba(91,214,138,.35)}
 .compare ul{margin:0;padding:0;list-style:none;display:grid;gap:9px}
-.compare li{display:flex;gap:10px;font-size:14.5px;line-height:1.45;color:#d6e0f5}
-.compare .mark{flex:none;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:11px;margin-top:1px}
+.compare li{position:relative;padding-left:30px;font-size:14.5px;line-height:1.5;color:#d6e0f5}
+.compare .mark{position:absolute;left:0;top:2px;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:11px}
 .before .mark{background:var(--red-soft);color:var(--red);border:1px solid rgba(255,128,128,.35)}
 .after .mark{background:var(--green-soft);color:var(--green);border:1px solid rgba(91,214,138,.4)}
 @media (max-width:780px){.compare{grid-template-columns:1fr}}
@@ -331,7 +333,7 @@ footer{border-top:1px solid var(--line-soft);background:#060b16;padding:36px 0 4
     </div>
     <div class="card-grid">
       <article class="card">
-        <div class="ico" aria-hidden="true">🔍</div>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#f6b73c" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></div>
         <h3>On-page SEO</h3>
         <p class="desc">Every core tag and length check, with pass/fail fields ready to filter.</p>
         <ul>
@@ -344,7 +346,7 @@ footer{border-top:1px solid var(--line-soft);background:#060b16;padding:36px 0 4
         </ul>
       </article>
       <article class="card">
-        <div class="ico" aria-hidden="true">🔗</div>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#f6b73c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1"/><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></svg></div>
         <h3>Open Graph &amp; Twitter/X</h3>
         <p class="desc">Know exactly which social tags are missing before a link is shared.</p>
         <ul>
@@ -356,7 +358,7 @@ footer{border-top:1px solid var(--line-soft);background:#060b16;padding:36px 0 4
         </ul>
       </article>
       <article class="card">
-        <div class="ico" aria-hidden="true">{ }</div>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#f6b73c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/><path d="M13.5 4.5l-3 15"/></svg></div>
         <h3>Structured data (JSON-LD)</h3>
         <p class="desc">All schema types and every Offer price, parsed block by block.</p>
         <ul>
@@ -368,7 +370,7 @@ footer{border-top:1px solid var(--line-soft);background:#060b16;padding:36px 0 4
         </ul>
       </article>
       <article class="card">
-        <div class="ico" aria-hidden="true">💲</div>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#f6b73c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5v19"/><path d="M16.8 7.2c-.9-1.4-2.6-2.1-4.7-2.1-2.7 0-4.5 1.4-4.5 3.5 0 5 9.2 2.7 9.2 7.5 0 2.1-2 3.6-4.9 3.6-2.2 0-4.1-.7-5.2-2.4"/></svg></div>
         <h3>Pricing &amp; offers</h3>
         <p class="desc">What a visitor actually sees on the page, not just in the markup.</p>
         <ul>
@@ -380,19 +382,19 @@ footer{border-top:1px solid var(--line-soft);background:#060b16;padding:36px 0 4
         </ul>
       </article>
       <article class="card">
-        <div class="ico" aria-hidden="true">🛒</div>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#f6b73c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3l14 7-6 2-2 6z"/></svg></div>
         <h3>CTA &amp; buy links</h3>
         <p class="desc">Follow the journey from pricing page to checkout.</p>
         <ul>
           <li>Count of purchase / subscribe / sign-up links</li>
           <li>Count of pricing and plan links</li>
           <li>Up to 20 sample links with text, href and kind</li>
-          <li>Detects pages with no price and no CTA</li>
+          <li>Batch summary flags missing pricing and CTA</li>
           <li>Works for SaaS, e-commerce and lead pages</li>
         </ul>
       </article>
       <article class="card">
-        <div class="ico" aria-hidden="true">📊</div>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#f6b73c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4.2-5.5"/><circle cx="12" cy="17" r="1.4" fill="#f6b73c" stroke="none"/></svg></div>
         <h3>Diagnosis &amp; score</h3>
         <p class="desc">A priority score for humans and issue codes for your pipeline.</p>
         <ul>
@@ -641,7 +643,7 @@ curl -X POST \
           <li>$0.02 per extra call</li>
           <li>Up to 10 pages per batch call → up to 15,000 page audits / month</li>
           <li>Single URL, batch &amp; sitemap endpoints</li>
-          <li>Usage &amp; billing dashboard on RapidAPI</li>
+          <li>Change or cancel your plan anytime on RapidAPI</li>
         </ul>
         <a class="btn btn-primary" href="https://rapidapi.com/%EA%B7%80%EC%97%AC%EC%9A%B4%EB%83%A5%EB%83%A5%EC%9D%B4%EB%93%A4/api/seo-pricing-page-audit-api" target="_blank" rel="noopener">Subscribe on RapidAPI →</a>
       </article>
@@ -654,7 +656,7 @@ curl -X POST \
           <li>$0.012 per extra call</li>
           <li>Up to 10 pages per batch call → up to 50,000 page audits / month</li>
           <li>Single URL, batch &amp; sitemap endpoints</li>
-          <li>Priority volume for scheduled audits</li>
+          <li>Same endpoints and fields as BASIC and PRO</li>
         </ul>
         <a class="btn btn-ghost" href="https://rapidapi.com/%EA%B7%80%EC%97%AC%EC%9A%B4%EB%83%A5%EB%83%A5%EC%9D%B4%EB%93%A4/api/seo-pricing-page-audit-api" target="_blank" rel="noopener">Subscribe on RapidAPI →</a>
       </article>
