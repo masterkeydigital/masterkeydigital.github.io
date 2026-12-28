@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /seo-pricing-auditor/whitelabel/
+Disallow: /masterkey-tools/kr/aeo/whitelabel/
 
 Sitemap: https://masterkeydigital.github.io/masterkey-tools/sitemap.xml
 Sitemap: https://masterkeydigital.github.io/k-aeo-data/sitemap.xml
